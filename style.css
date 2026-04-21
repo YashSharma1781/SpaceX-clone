@@ -1,0 +1,498 @@
+@import url('https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Familjen Grotesk', sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Header/Navbar */
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 40px;
+  background: #000;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  width: 200px;
+}
+
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Centered Nav Menu */
+.desktop-main-menu ul {
+  display: flex;
+  gap: 25px;
+}
+
+.desktop-main-menu ul li a {
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.desktop-main-menu ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 1px;
+  background: white;
+  transition: width 0.3s ease-in-out;
+}
+
+.desktop-main-menu ul li a:hover::after {
+  width: 100%;
+}
+
+/* Right Menu */
+.right-menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.right-menu a {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* Hamburger */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 16px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background-color: #fff;
+}
+
+
+@media (max-width: 1000px) {
+  .desktop-main-menu {
+    display: none;
+  }
+}
+
+/* Hero Section */
+.hero {
+  width: 100%;
+  height: 100vh;
+  background: url('mars.jpg') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-top: 80px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+  max-width: 90%;
+  padding: 20px;
+}
+
+
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* AXIOM Section */
+.axiom {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.axiom-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.axiom::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); 
+  z-index: 1;
+}
+
+.axiom-content.left-aligned {
+  position: relative;
+  z-index: 2;
+  padding-left: 60px;
+  max-width: 700px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.axiom-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 10px 0;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.axiom-content h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 10px 28px;
+  border: 1.5px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 0;
+
+}
+
+
+.cta-btn:hover {
+  background-color: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.launch {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: url("falcon9.png") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: white;
+  overflow: hidden;
+}
+
+.launch::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.35); 
+  z-index: 1;
+}
+
+.launch-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 700px;
+}
+
+.launch-content h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.launch-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 10px 28px;
+  border: 1.5px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 0;
+}
+
+.cta-btn:hover {
+  background-color: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.starship {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: url('starship.png') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: white;
+  overflow: hidden;
+}
+
+.starship::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+
+.starship-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 700px;
+}
+
+.starship-content h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  opacity: 0.9;
+  text-transform: uppercase;
+}
+
+.starship-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 10px 28px;
+  border: 1.5px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 0;
+}
+
+.cta-btn:hover {
+  background-color: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+.spaceflight {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: url('image.png') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: white;
+  overflow: hidden;
+}
+
+.spaceflight::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.35); 
+  z-index: 1;
+}
+
+.spaceflight-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 700px;
+}
+
+.spaceflight-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 10px 28px;
+  border: 1.5px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 0;
+}
+
+.cta-btn:hover {
+  background-color: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+/* Hamburger Icon */
+.hamburger {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 20px;
+  margin-left: 20px;
+  z-index: 1100;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: white;
+}
+
+/* Right-side Sidebar Menu (not fullscreen now) */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 100vh;
+  background-color: #000;
+  z-index: 1000;
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+  box-shadow: -4px 0 10px rgba(0,0,0,0.5);
+}
+
+.mobile-nav.active {
+  transform: translateX(0);
+}
+
+.mobile-nav ul {
+  list-style: none;
+  padding: 120px 20px;
+}
+  
+.mobile-nav ul li {
+  padding: 20px 0;
+  border-bottom: 1px solid #333;
+}
+
+.mobile-nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: 'Familjen Grotesk', sans-serif;
+  font-weight: 500;
+}
